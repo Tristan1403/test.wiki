@@ -1,1 +1,17 @@
-Welcome to the test wiki!
+## Comment creer un git complet
+1. création du fichier
+    - creer le fichier sur visual par example
+2. création du git
+    - clicker sur ajouter au controle du code
+    source
+    - appuyer sur git  
+    - choisir l'option local uniquement
+    - verifier si le chemin du git est le bon
+3. création du repository et le lier au git
+    - creer un repositery local
+    - copier ce lien ![Ceci est un exemple d’image](tutoImage.jpg)
+    - coller le lien dans la console git de notre nouveau fichier
+4. configuration du git
+    - taper : git flow init 
+    - taper sur enter jusqu'à la fin de la commande
+5. 
