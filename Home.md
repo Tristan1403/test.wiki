@@ -14,4 +14,9 @@
 4. configuration du git
     - taper : git flow init 
     - taper sur enter jusqu'à la fin de la commande
-5. 
+5. push la nouvelle branch
+    - faire un push pour pusher la branch dévelop
+6. faire un read.me
+    - créer un wiki par example pour apprendre au utilisateur du git à faire un git flow init en local
+7. lien de ce wiki
+[aller click ici](https://github.com/Tristan1403/test/wiki "google")
